@@ -107,3 +107,14 @@
 @keyframes tickerBlink{0%,100%{opacity:1}50%{opacity:.35}}
 @media(max-width:560px){.news-ticker{min-height:39px}.ticker-label{padding:0 10px;font-size:9px}.ticker-content{font-size:10px;gap:32px;padding-left:16px;animation-duration:27s}}
 @media(prefers-reduced-motion:reduce){.ticker-content,.ticker-live-dot{animation:none}.ticker-content{white-space:normal;width:auto;padding:8px 12px}}
+
+
+/* Logo PRABU NEWS diperbesar dan dibuat lebih menonjol */
+.header .header-inner{min-height:126px}
+.header .brand{gap:14px;flex-shrink:0}
+.header .brand-logo{width:108px;height:108px;object-fit:contain}
+.header .brand b,.header .brand strong{font-size:27px;letter-spacing:1.2px}
+.header .brand small{font-size:9px;letter-spacing:1.25px}
+@media(max-width:1100px) and (min-width:851px){.header .header-inner{gap:14px}.header nav{gap:12px}.header nav a{font-size:11px}.header .brand-logo{width:92px;height:92px}}
+@media(max-width:850px){.header .header-inner{min-height:94px;padding:9px 0}.header .brand-logo{width:78px;height:78px}.header .brand{gap:11px}.header .brand b,.header .brand strong{font-size:23px}.header .brand small{font-size:8px}}
+@media(max-width:380px){.header .brand-logo{width:68px;height:68px}.header .brand b,.header .brand strong{font-size:20px}.header .brand small{font-size:7px}}
