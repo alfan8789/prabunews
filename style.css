@@ -15,3 +15,79 @@
 .wa-complaint .wa-icon{display:grid;place-items:center;width:100%;height:100%;font-size:0;border:0}
 .wa-complaint .wa-icon svg{display:block;width:46px;height:46px;fill:#fff}
 @media(max-width:560px){.wa-complaint .wa-icon svg{width:43px;height:43px}}
+
+
+/* PRABU NEWS — penyempurnaan pengalaman mobile */
+@media(max-width:768px){
+  body{background:#f7f7f8}
+  .topline{font-size:10px}
+  .top-inner{padding:6px 0;gap:8px}
+  .header{position:sticky;top:0;z-index:900;box-shadow:0 3px 14px rgba(20,20,25,.07)}
+  .header-inner{min-height:66px;padding:8px 0;gap:10px}
+  .brand{gap:8px}
+  .brand-logo{width:44px;height:44px}
+  .brand b,.brand strong{font-size:18px;letter-spacing:.7px}
+  .brand small{font-size:7px;letter-spacing:.65px}
+  .menu-toggle{width:42px;height:42px;border-radius:12px;background:#fff1f2;color:var(--red);font-size:24px;display:grid;place-items:center;margin-left:auto}
+  .header nav,.header nav.open{order:6;display:none;width:100%;padding:12px;margin:0 0 5px;background:#fff;border:1px solid #eee;border-radius:14px;box-shadow:0 12px 25px rgba(0,0,0,.08);grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .header nav.open{display:grid}
+  .header nav a{display:flex;align-items:center;min-height:42px;padding:0 11px;border-radius:9px;background:#f7f7f8;font-size:12px}
+  .header nav a.active{background:#fff0f1;color:var(--red)}
+  .header nav a.complaint-nav{background:#eaf8ef;color:#168b49!important}
+  .breaking{margin:13px 0 17px;padding:8px 10px;border-radius:8px;gap:9px}
+  .breaking b{white-space:nowrap;border-radius:4px;font-size:9px}
+  .breaking span{font-size:10px;line-height:1.35}
+  .hero-grid{gap:19px}
+  .section-heading{margin-bottom:11px;padding-bottom:8px}
+  .section-heading span{font-size:12px}
+  .section-heading a{font-size:10px}
+  .video-frame{border-radius:12px;overflow:hidden}
+  .play-icon{width:50px;height:50px}
+  .lead-card{border:0;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 4px 16px rgba(20,20,25,.06)}
+  .lead-card img{height:auto;aspect-ratio:16/9;object-fit:cover}
+  .lead-copy{padding:13px}
+  .lead-copy h1{font-size:19px;line-height:1.22}
+  .lead-copy p{font-size:12px}
+  .quick-links{gap:8px;margin-top:10px}
+  .quick-links a{border-radius:9px;padding:11px;font-size:11px}
+  .section{margin-top:27px}
+  .video-grid{gap:10px}
+  .video-card{background:#fff;border:1px solid #eee;border-radius:11px;padding:8px;overflow:hidden}
+  .video-thumb{border-radius:8px;overflow:hidden}
+  .video-card b{font-size:12px;line-height:1.3}
+  .video-card small{font-size:10px;line-height:1.35}
+  .live-section{padding:17px;border-radius:13px;gap:14px}
+  .live-section h2{font-size:20px}
+  .live-section p{font-size:11px}
+  .live-screen{border-radius:10px;overflow:hidden}
+  .news-layout{gap:14px}
+  .news-list{gap:0;background:#fff;border:1px solid #eee;border-radius:12px;padding:0 12px}
+  .news-item{grid-template-columns:104px minmax(0,1fr);gap:11px;padding:12px 0;margin:0}
+  .news-item img{width:104px;height:92px;border-radius:8px;object-fit:cover}
+  .news-item h3{font-size:13px;line-height:1.28;margin:4px 0}
+  .news-item p{font-size:10px;line-height:1.4}
+  .news-item small{font-size:9px}
+  .category{font-size:9px}
+  .popular{order:0;border:0;border-radius:12px;background:#fff;padding:14px}
+  .popular li{padding:9px 0;font-size:11px}
+  .search-box input{border-radius:9px}
+  .about{padding:18px;border-radius:12px}
+  .about h2{font-size:21px}
+  .about p{font-size:12px}
+  .setup-note{font-size:11px;border-radius:8px}
+  footer{margin-top:30px}
+  .footer-inner{padding:19px 0}
+  .wa-complaint{right:15px;bottom:15px;width:62px;height:62px}
+  .wa-complaint .wa-icon svg{width:45px;height:45px}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 22px)}
+  .top-inner span:first-child{max-width:58%;line-height:1.25}
+  .brand-logo{width:40px;height:40px}
+  .brand b,.brand strong{font-size:16px}
+  .brand small{font-size:6px}
+  .news-item{grid-template-columns:90px minmax(0,1fr);gap:9px}
+  .news-item img{width:90px;height:84px}
+  .news-item h3{font-size:12px}
+  .wa-complaint{width:58px;height:58px}
+}
