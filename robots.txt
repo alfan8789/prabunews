@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://prabunews.biz.id/sitemap.xml\n
