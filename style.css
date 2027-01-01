@@ -152,3 +152,7 @@
 .rubric-card:hover{transform:translateY(-2px);box-shadow:0 5px 16px rgba(0,0,0,.07);color:var(--red)}
 @media(max-width:700px){.rubric-section{margin:23px 0 5px}.rubric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.rubric-card{min-height:58px;padding:10px;font-size:11px}}
 @media(max-width:360px){.rubric-grid{grid-template-columns:1fr}}
+
+
+/* Ikon media sosial PRABU NEWS */
+.social-links{display:flex;align-items:center;gap:8px;margin-left:auto;padding:5px 0}.social-label{font-size:9px;font-weight:900;letter-spacing:.7px;color:#666;margin-right:3px}.social-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:900;transition:transform .2s,box-shadow .2s}.social-icon:hover{transform:translateY(-3px);box-shadow:0 5px 12px rgba(0,0,0,.2)}.social-icon.tiktok{background:#111}.social-icon.facebook{background:#1877f2;font-family:Arial,sans-serif;font-size:24px}.social-icon.instagram{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);font-size:26px}.social-icon.x-social{background:#000;font-size:17px}@media(max-width:850px){.social-links{order:4;flex:1 0 100%;justify-content:center;margin:0;padding:2px 0 9px}.social-label{font-size:9px}.social-icon{width:32px;height:32px}}@media(max-width:420px){.social-links{gap:10px}.social-icon{width:31px;height:31px}}
